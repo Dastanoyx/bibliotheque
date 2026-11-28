@@ -1,0 +1,61 @@
+/* Feuille de style JavaFX : mêmes principes que le CSS web, propriétés préfixées par -fx- */
+
+.root {
+    -fx-font-size: 13px;
+    -fx-background-color: #f4f6f8;
+}
+
+.entete {
+    -fx-background-color: #1f3b4d;
+}
+
+.entete .titre {
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.entete .sous-titre {
+    -fx-text-fill: #b9cbd6;
+}
+
+.formulaire {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #dde3e8;
+    -fx-border-radius: 8;
+}
+
+.titre-section {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f3b4d;
+}
+
+.button {
+    -fx-cursor: hand;
+}
+
+.btn-principal {
+    -fx-background-color: #2e7d5b;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.btn-danger {
+    -fx-background-color: #c0392b;
+    -fx-text-fill: white;
+}
+
+.table-view {
+    -fx-background-radius: 8;
+}
+
+.statut {
+    -fx-text-fill: #4a5a66;
+}
+
+.statut-erreur {
+    -fx-text-fill: #c0392b;
+    -fx-font-weight: bold;
+}
